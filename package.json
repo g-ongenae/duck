@@ -6,9 +6,11 @@
   "scripts": {
     "dev": "vite --host 0.0.0.0",
     "build": "vite build --base=./",
-    "preview": "vite preview --host 0.0.0.0"
+    "preview": "vite preview --host 0.0.0.0",
+    "knip": "knip"
   },
   "devDependencies": {
+    "knip": "^6.56.2",
     "vite": "^7.1.0"
   }
 }
